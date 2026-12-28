@@ -189,8 +189,8 @@ importers:
         specifier: ^5.0.5
         version: 5.0.7
       octokit-from-auth:
-        specifier: ^0.3.0
-        version: 0.3.4
+        specifier: ^0.4.0
+        version: 0.4.0
     devDependencies:
       '@eslint-community/eslint-plugin-eslint-comments':
         specifier: 4.8.1
@@ -3310,6 +3310,10 @@ packages:
   octokit-from-auth@0.3.4:
     resolution: {integrity: sha512-6DOhYYzSdnveSXdWXgZwzX6vOUKL+vDaS5CuH3IrfySJiz2T7OwWxkQhhwBk1esroVQyNDnHSTcztADcfIpBPg==}
     engines: {node: '>=20.0.0'}
+
+  octokit-from-auth@0.4.0:
+    resolution: {integrity: sha512-m1bEf1CCiLRes/VU+gbaQ+mOCzLrj4kFrWQK14w31DTR0etGj7u7AE29igyhOpUROEZDRUl3xYgi5iOyqYqSqg==}
+    engines: {node: '>=22.22.2'}
 
   octokit@5.0.7:
     resolution: {integrity: sha512-eXwMd2YynKrm6o6nxYvLnlX2pU85Y8fWpilU0udHwMqDymuz/o+0SGFgZYubceYUeuBf4MZjK23m4NMbCU8y4w==}
@@ -7344,6 +7348,11 @@ snapshots:
   obug@3.0.0: {}
 
   octokit-from-auth@0.3.4:
+    dependencies:
+      get-github-auth-token: 0.2.2
+      octokit: 5.0.7
+
+  octokit-from-auth@0.4.0:
     dependencies:
       get-github-auth-token: 0.2.2
       octokit: 5.0.7
