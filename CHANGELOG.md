@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.4](https://github.com/JoshuaKGoldberg/github-username-to-emails/compare/0.3.3...0.3.4) (2026-12-28)
+
+### Bug Fixes
+
+- **deps:** update dependency octokit-from-auth to ^0.4.0 ([#1001](https://github.com/JoshuaKGoldberg/github-username-to-emails/issues/1001)) ([b9829b9](https://github.com/JoshuaKGoldberg/github-username-to-emails/commit/b9829b9ffdbda9fc66a7008814ffb44a5e1165dc))
+
 ## [0.3.3](https://github.com/JoshuaKGoldberg/github-username-to-emails/compare/0.3.2...0.3.3) (2026-11-24)
 
 ### Bug Fixes
